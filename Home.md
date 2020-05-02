@@ -1,1 +1,1 @@
-Welcome to the Symphony wiki!
+기록용 위키
