@@ -1,1 +1,1 @@
-s
+- i18n, react-intl
