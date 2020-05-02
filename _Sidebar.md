@@ -1,1 +1,1 @@
-- i18n, react-intl
+[TODO](https://github.com/k0603156/RE/issues/40)
