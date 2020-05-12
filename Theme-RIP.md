@@ -1,3 +1,4 @@
+```javascript
 const Theme = () => {
   const ROOT_SIDE_OFFSET = "5vw";
   const COLOR = {
@@ -120,3 +121,5 @@ const Theme = () => {
   return theme;
 };
 export default Theme();
+
+```
