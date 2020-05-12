@@ -1,5 +1,3 @@
-```javascript
-
 const Theme = () => {
   const ROOT_SIDE_OFFSET = "5vw";
   const COLOR = {
@@ -60,7 +58,7 @@ const Theme = () => {
         Object.assign(object, callback(object, { key, value })),
       {},
     );
-
+  //todo: 뎁스가 너무 깊어질 것 같으니 메소드 체이닝으로 바꾸기
   const FONT_STYLES: any = mixSubTheme(FONT.FAMILY, (_familyObj, family) => ({
     [family.key]: mixSubTheme(FONT.SIZE, (_sizeObj, size) => ({
       [size.key]: mixSubTheme(FONT.COLOR, (_colorObj, color) => {
@@ -122,5 +120,3 @@ const Theme = () => {
   return theme;
 };
 export default Theme();
-
-```
